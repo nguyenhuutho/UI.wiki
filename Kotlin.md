@@ -8,3 +8,7 @@
 * Kotlin cung cấp một lượng lớn các **func xử lý String** cho cả Regular Expression và Plain String
 * **Tripble-quotes String** cung cấp cho ta một cách clean để viết Expression khi mà muốn viết một đoạn Expression dài và phức tạp
 * **Local function** giúp bạn cấu trúc code sạch hơn và tránh duplicate code
+
+
+
+##`` Chap 4 [Classes, Objects, Interfaces]
