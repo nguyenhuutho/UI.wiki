@@ -10,5 +10,12 @@
 * **Local function** giúp bạn cấu trúc code sạch hơn và tránh duplicate code
 
 
+ 
+## Chap 4 [Classes, Objects, Interfaces] {Page 78}
+_Ở chương này chúng ta sẽ bàn luận đến một số vấn đề sau:_
+1. Classes and interfaces
+1. Nontrivial properties and constructors
+1. Data classes and class delegation
+1. Using the object keyword
 
-##`` Chap 4 [Classes, Objects, Interfaces]
+Trong chương này, chúng ta sẽ đi sâu hơn và cách mà class trong Kotlin hoạt động, bạn sẽ thấy cú pháp để khai báo một class. Bạn sẽ biết cách khai báo method hoặc properties, sử dụng primary contructor và làm việc với enums. Và nhiều hơn thế
