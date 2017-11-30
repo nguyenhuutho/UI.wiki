@@ -1,1 +1,10 @@
-Welcome to the Kotlin wiki!
+# Welcome to the Kotlin wiki!
+### 3.7 Summary
+* Kotlin không định nghĩa Collection của riêng nó và nó **extends** Java collection
+* Khai báo **Default value** cho **Function Parameters** là một cách tuyệt vời để để định nghĩa các **Overload function** và cú pháp **Name Args** làm cho function khi được gọi sẽ rõ ràng và dễ đọc hơn
+* Function và Properties có thể khai báo trực tiếp ở một File.kt, không chỉ dễ đọc hơn mà nó còn là cách cấu trúc code linh động, hợp lý hơn
+* **Extension function** và **Extension Properties** cho phép bạn **extends** API của bất cứ class nào, bao gồm cả những class trong external libs, mà không cần modifying source code của thư viện đó
+* **Infix** giúp method được gọi như là method có 1 agrs
+* Kotlin cung cấp một lượng lớn các **func xử lý String** cho cả Regular Expression và Plain String
+* **Tripble-quotes String** cung cấp cho ta một cách clean để viết Expression khi mà muốn viết một đoạn Expression dài và phức tạp
+* **Local function** giúp bạn cấu trúc code sạch hơn và tránh duplicate code
