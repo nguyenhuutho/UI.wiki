@@ -1,1 +1,1 @@
-Welcome to the UI wiki!
+Welcome to the Kotlin wiki!
